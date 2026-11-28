@@ -61,6 +61,7 @@ display: block;
 }
 body {
     background-color: var(--fon);
+    overflow-x: hidden;
 }
 #title {
     margin: 15px;
@@ -183,30 +184,23 @@ height: 600px;
     display: flex;
     height: 90%;
     transition: transform 0.4s ease;
-    will-change: transform;
 }
 .cards {
-    display: flex;
+   display: flex;
     flex: 0 0 100%;
-    gap: 5px;
     height: 100%;
-     background-color: var(--margin);
-     border: var(--margin) solid;
-     border-radius: 25px;
-     transform: translateZ(0);
-    backface-visibility: hidden;
+    border-radius: 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5); /* Повертаємо безпечну тінь */
+    background-color: transparent;
 }
 .cards img {
     flex: 1;
 width: 50%;
+border-radius:25px 0 0 25px;
 object-fit: cover;
 height: 100%;
 display: block;
-z-index: 2;
- border-radius: 25px;
-     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
-      transform: translateZ(0);
-    backface-visibility: hidden;
+   
 
 }
 .cards-text {
@@ -215,6 +209,7 @@ z-index: 2;
     flex-direction: column;
     justify-content: center;
     text-align: center;
+    background-color: var(--margin);
     font-size: 1.1rem;
     line-height: 1.5rem; 
     padding: 60px 80px ;
