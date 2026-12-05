@@ -14,6 +14,14 @@
 margin: 0;
 padding: 0;
 }
+@font-face {
+    font-family: 'Roboto';
+    src: url('fonts/Roboto-Regular.woff2') format('woff2');
+    font-display: swap;
+}
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+}
 .nav {
      display: flex;
     justify-content: space-evenly;
@@ -115,7 +123,7 @@ background-color: var(--margin);
     padding: 5px;
 }
 .serv {
-    transition: transform;
+    transition: transform 0.3s ease;
 }
 .serv:hover {
     display: inline-block;
@@ -268,6 +276,6 @@ footer {
     gap: 155px;
     background-color: var(--margin);
 }
-.instgram img {
-    width: 2px;
+.instagram img {
+    width: 24px;
 }
